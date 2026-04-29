@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Actividad 7 - Carga</title>
+
+<link rel="stylesheet" href="./css/styles.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+</head>
+
+<header class="header">
+    <h1 class="logo">
+        <span>Compare</span>Insta
+    </h1>
+</header>
+
+<body>
+    
+
+<div class="container">
+    <div class="form-card">
+
+        <h2>Cargar Producto</h2>
+
+        <form id="form">
+
+            <input type="text" id="nombre" placeholder="Nombre del producto" required>
+
+            <input type="number" id="precio" placeholder="Precio" required>
+
+            <input type="text" id="tienda" placeholder="Tienda" required>
+
+            <select id="categoria">
+                <option value="">Seleccionar categoría</option>
+                <option>Heladera</option>
+                <option>Lavarropas</option>
+                <option>Microondas</option>
+                <option>Televisor</option>
+            </select>
+
+            <input type="file" id="imagen">
+
+            <img id="preview">
+
+            <button type="submit">Guardar</button>
+
+        </form>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="./js/script.js"></script>
+
+</body>
+</html>
